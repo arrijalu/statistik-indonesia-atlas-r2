@@ -1,5 +1,26 @@
 [
-  { "file": "1-recipes.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "2-recipe.jpg", "path": "#/recipe/lemon-chickpea-pasta", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "3-recipe-phone.jpg", "path": "#/recipe/black-bean-tacos", "viewport": { "width": 390, "height": 844 } }
+  {
+    "file": "screenshots/1-cover.png",
+    "path": "#/",
+    "viewport": { "width": 1280, "height": 900 },
+    "title": "Cover — Indonesia in 2025 summary band, six animated counters"
+  },
+  {
+    "file": "screenshots/2-figures.png",
+    "path": "#/figures",
+    "viewport": { "width": 1280, "height": 900 },
+    "title": "Figures — sortable, searchable indicator register"
+  },
+  {
+    "file": "screenshots/3-provinces.png",
+    "path": "#/provinces",
+    "viewport": { "width": 1280, "height": 900 },
+    "title": "Provinces — the 38-province population explorer"
+  },
+  {
+    "file": "screenshots/4-phone.png",
+    "path": "#/",
+    "viewport": { "width": 390, "height": 844 },
+    "title": "Phone — cover at 390×844 (DPR 2)"
+  }
 ]
