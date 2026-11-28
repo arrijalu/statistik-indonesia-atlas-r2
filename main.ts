@@ -1,3 +1,6 @@
+// Statistik Indonesia Atlas — entry for the make.fun competition best-national-statistics-site-20261126-0539.
+// Running this program copies app/ and screenshots/ from here into /output,
+// and then writes dossier.json into that same /output directory.
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
